@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Portfolio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>My Portfolio</title>
+</head>
+<body>
+    <div id="container">
+        <div class="portfolio-overlay">
+            
+            <div class="header">
+                <h1>Jamie G</h1>
+                <p>Network Security Enthusiast and Novice Reverse Engineer</p>
+                <p><small>Cyber Security BSc (Hons)</small></p>
+            </div>
+
+            <div class="nav-menu">
+                <a href="#" class="nav-item active" data-panel="about">About</a>
+                <a href="#" class="nav-item" data-panel="projects">Projects</a>
+                <a href="#" class="nav-item" data-panel="contact">Contact</a>
+            </div>
+
+            <div class="loading-overlay" id="loadingOverlay">
+                <div class="loading-text">Initialising</div>
+                <div class="loading-bar">
+                    <div class="loading-progress" id="loadingProgress"></div>
+                </div>
+            </div>
+
+            <div class="instructions" id="instructions">
+                Drag to rotate • Scroll to zoom • Click navigation to explore
+            </div>
+
+            <div class="portfolio-panel" id="portfolioPanel">
+                <div class="panel-title">Whoami</div>
+                <div id="panelContent">
+                    <p style="color: #ccc; line-height: 1.6; margin-bottom: 20px;">Hi, I'm Jamie, a cybersecurity student at the <span id="UOG">University of Gloucestershire</span>. My core interests lie in network security, exploit development, digital forensics, and malware analysis.</p>
+                    <p style="color: #ccc; line-height: 1.6; margin-bottom: 20px;">From complex <span id="NSA">NSA</span> exploits such as <span id="EternalBlue">EternalBlue</span> and <span id="EternalRomance">EternalRomance</span> to simple social engineering techniques leveraged by <span id="LazarusGroup">Lazarus Group</span>, its always fascinated me how attackers can exploit, infiltrate and compromise systems designed to be impenetrable.</p>
+                    <p style="color: #ccc; line-height: 1.6; margin-bottom: 20px;">This fascination drove me to explore how such feats are achieved at a fundamental level, ultimately leading me to pursue cyber security.</p>
+                    <p style="color: #ccc; line-height: 1.6; margin-bottom: 20px;">Throughout my degree, I aim to sharpen my skills in exploit development and work toward earning certifications such as CompTIA Network+, CompTIA Security+, CCNP, and OSCP.</p>
+                </div>
+            </div>
+
+            <div class="contact-panel" id="contactPanel">
+                <div class="panel-title">Get In Touch</div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope contact-icon"></i>
+                    JamieGilbert_jobs@proton.me
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-linkedin contact-icon"></i>
+                    <a href="https://www.linkedin.com/in/jamie-g-942224291/" id="linkedin_profile" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-github contact-icon"></i>
+                    <a href="https://github.com/Index-orange/" id="github_profile2" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+                <div id="ukClock" style="font-family: monospace; font-size: 1.5em;"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="NetworkWeb.js"></script>
+    <script src="PortfolioData.js"></script>
+    <script src="GetUKTime.js"></script>
+</body>
+</html>
